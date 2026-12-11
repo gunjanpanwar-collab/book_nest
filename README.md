@@ -18,11 +18,3 @@ A personalised AI-powered reading journal and book tracker.
    ```
 2. Frontend: open `index.html` with VS Code Live Server (or any static server).
 
-## Deploy on Render
-
-1. Push this repo to GitHub.
-2. Render dashboard -> New -> Blueprint -> pick this repo (uses `render.yaml`).
-3. Enter `GEMINI_API_KEY` when asked.
-4. After both services are live, set `ALLOWED_ORIGINS` on `booknest-api` to the frontend URL, and set `RENDER_BACKEND_URL` at the top of `script.js` to the backend URL. Commit and push.
-
-The free backend sleeps when idle, so the first AI reply can take about a minute.
